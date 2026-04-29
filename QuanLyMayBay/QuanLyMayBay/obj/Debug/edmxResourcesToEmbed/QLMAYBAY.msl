@@ -1,0 +1,223 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="QUANLYMAYBAYModelStoreContainer" CdmEntityContainer="QUANLYMAYBAYEntities">
+    <EntitySetMapping Name="CAUHINH_GHE">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.CAUHINH_GHE">
+        <MappingFragment StoreEntitySet="CAUHINH_GHE">
+          <ScalarProperty Name="MACG" ColumnName="MACG" />
+          <ScalarProperty Name="MAMB" ColumnName="MAMB" />
+          <ScalarProperty Name="HANGGHE" ColumnName="HANGGHE" />
+          <ScalarProperty Name="SOLUONG" ColumnName="SOLUONG" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CHECKINs">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.CHECKIN">
+        <MappingFragment StoreEntitySet="CHECKIN">
+          <ScalarProperty Name="MACHECKIN" ColumnName="MACHECKIN" />
+          <ScalarProperty Name="MAVE" ColumnName="MAVE" />
+          <ScalarProperty Name="MAKH" ColumnName="MAKH" />
+          <ScalarProperty Name="MACB" ColumnName="MACB" />
+          <ScalarProperty Name="TRANGTHAI" ColumnName="TRANGTHAI" />
+          <ScalarProperty Name="THOIGIAN_CHECKIN" ColumnName="THOIGIAN_CHECKIN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CHITIETVEs">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.CHITIETVE">
+        <MappingFragment StoreEntitySet="CHITIETVE">
+          <ScalarProperty Name="MAVE" ColumnName="MAVE" />
+          <ScalarProperty Name="MAPHIEU" ColumnName="MAPHIEU" />
+          <ScalarProperty Name="NGAYDAT" ColumnName="NGAYDAT" />
+          <ScalarProperty Name="GIATIEN" ColumnName="GIATIEN" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CHUCVUs">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.CHUCVU">
+        <MappingFragment StoreEntitySet="CHUCVU">
+          <ScalarProperty Name="MACV" ColumnName="MACV" />
+          <ScalarProperty Name="TENCV" ColumnName="TENCV" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="CHUYENBAYs">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.CHUYENBAY">
+        <MappingFragment StoreEntitySet="CHUYENBAY">
+          <ScalarProperty Name="MACB" ColumnName="MACB" />
+          <ScalarProperty Name="TRANGTHAI" ColumnName="TRANGTHAI" />
+          <ScalarProperty Name="MAMB" ColumnName="MAMB" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="GHEs">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.GHE">
+        <MappingFragment StoreEntitySet="GHE">
+          <ScalarProperty Name="MAGHE" ColumnName="MAGHE" />
+          <ScalarProperty Name="MAMB" ColumnName="MAMB" />
+          <ScalarProperty Name="TENGHE" ColumnName="TENGHE" />
+          <ScalarProperty Name="HANGGHE" ColumnName="HANGGHE" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="GIOHANGs">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.GIOHANG">
+        <MappingFragment StoreEntitySet="GIOHANG">
+          <ScalarProperty Name="MAGH" ColumnName="MAGH" />
+          <ScalarProperty Name="MAKH" ColumnName="MAKH" />
+          <ScalarProperty Name="NGAYTAO" ColumnName="NGAYTAO" />
+          <ScalarProperty Name="TRANGTHAI" ColumnName="TRANGTHAI" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="GIOHANG_CHITIET">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.GIOHANG_CHITIET">
+        <MappingFragment StoreEntitySet="GIOHANG_CHITIET">
+          <ScalarProperty Name="MAGH" ColumnName="MAGH" />
+          <ScalarProperty Name="MACB" ColumnName="MACB" />
+          <ScalarProperty Name="SOLUONG" ColumnName="SOLUONG" />
+          <ScalarProperty Name="GIATIEN" ColumnName="GIATIEN" />
+          <ScalarProperty Name="THOIGIANGIU" ColumnName="THOIGIANGIU" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="GIOHANG_HANHKHACH">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.GIOHANG_HANHKHACH">
+        <MappingFragment StoreEntitySet="GIOHANG_HANHKHACH">
+          <ScalarProperty Name="MAHK" ColumnName="MAHK" />
+          <ScalarProperty Name="SOGHE" ColumnName="SOGHE" />
+          <ScalarProperty Name="MAGH" ColumnName="MAGH" />
+          <ScalarProperty Name="MACB" ColumnName="MACB" />
+          <ScalarProperty Name="HANGGHE" ColumnName="HANGGHE" />
+          <ScalarProperty Name="TENHANHKHACH" ColumnName="TENHANHKHACH" />
+          <ScalarProperty Name="NGAYSINH" ColumnName="NGAYSINH" />
+          <ScalarProperty Name="GIOITINH" ColumnName="GIOITINH" />
+          <ScalarProperty Name="EMAIL" ColumnName="EMAIL" />
+          <ScalarProperty Name="SDT" ColumnName="SDT" />
+          <ScalarProperty Name="HANGLY_XACHTAY" ColumnName="HANGLY_XACHTAY" />
+          <ScalarProperty Name="HANHLYKYGUI" ColumnName="HANHLYKYGUI" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="HANGGHE_GIA">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.HANGGHE_GIA">
+        <MappingFragment StoreEntitySet="HANGGHE_GIA">
+          <ScalarProperty Name="MAHG" ColumnName="MAHG" />
+          <ScalarProperty Name="MACB" ColumnName="MACB" />
+          <ScalarProperty Name="HANGGHE" ColumnName="HANGGHE" />
+          <ScalarProperty Name="GIA_COSO" ColumnName="GIA_COSO" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="HANHLies">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.HANHLY">
+        <MappingFragment StoreEntitySet="HANHLY">
+          <ScalarProperty Name="MAHL" ColumnName="MAHL" />
+          <ScalarProperty Name="MAVE" ColumnName="MAVE" />
+          <ScalarProperty Name="MACB" ColumnName="MACB" />
+          <ScalarProperty Name="LOAIHL" ColumnName="LOAIHL" />
+          <ScalarProperty Name="KHOILUONG" ColumnName="KHOILUONG" />
+          <ScalarProperty Name="KICHTHUOC" ColumnName="KICHTHUOC" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="KHACHHANGs">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.KHACHHANG">
+        <MappingFragment StoreEntitySet="KHACHHANG">
+          <ScalarProperty Name="MAKH" ColumnName="MAKH" />
+          <ScalarProperty Name="TENKH" ColumnName="TENKH" />
+          <ScalarProperty Name="EMAIL" ColumnName="EMAIL" />
+          <ScalarProperty Name="MATKHAU" ColumnName="MATKHAU" />
+          <ScalarProperty Name="SDT" ColumnName="SDT" />
+          <ScalarProperty Name="DIACHI" ColumnName="DIACHI" />
+          <ScalarProperty Name="GTINH" ColumnName="GTINH" />
+          <ScalarProperty Name="NGSINH" ColumnName="NGSINH" />
+          <ScalarProperty Name="QUOCGIA" ColumnName="QUOCGIA" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="LOTRINHs">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.LOTRINH">
+        <MappingFragment StoreEntitySet="LOTRINH">
+          <ScalarProperty Name="MALT" ColumnName="MALT" />
+          <ScalarProperty Name="MACB" ColumnName="MACB" />
+          <ScalarProperty Name="SBDI" ColumnName="SBDI" />
+          <ScalarProperty Name="SBDEN" ColumnName="SBDEN" />
+          <ScalarProperty Name="GIOCATCANH" ColumnName="GIOCATCANH" />
+          <ScalarProperty Name="GIOHACANH" ColumnName="GIOHACANH" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="MAYBAYs">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.MAYBAY">
+        <MappingFragment StoreEntitySet="MAYBAY">
+          <ScalarProperty Name="MAMB" ColumnName="MAMB" />
+          <ScalarProperty Name="TENMB" ColumnName="TENMB" />
+          <ScalarProperty Name="HANG" ColumnName="HANG" />
+          <ScalarProperty Name="TONGSOGHE" ColumnName="TONGSOGHE" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="NHANVIENs">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.NHANVIEN">
+        <MappingFragment StoreEntitySet="NHANVIEN">
+          <ScalarProperty Name="MANV" ColumnName="MANV" />
+          <ScalarProperty Name="TENNV" ColumnName="TENNV" />
+          <ScalarProperty Name="SDT" ColumnName="SDT" />
+          <ScalarProperty Name="MACV" ColumnName="MACV" />
+          <ScalarProperty Name="MATKHAU" ColumnName="MATKHAU" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="PHIEUDATVEs">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.PHIEUDATVE">
+        <MappingFragment StoreEntitySet="PHIEUDATVE">
+          <ScalarProperty Name="MAPHIEU" ColumnName="MAPHIEU" />
+          <ScalarProperty Name="NGLAP" ColumnName="NGLAP" />
+          <ScalarProperty Name="MANV" ColumnName="MANV" />
+          <ScalarProperty Name="MAKH" ColumnName="MAKH" />
+          <ScalarProperty Name="TRANGTHAI" ColumnName="TRANGTHAI" />
+          <ScalarProperty Name="MAGH" ColumnName="MAGH" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="SANBAYs">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.SANBAY">
+        <MappingFragment StoreEntitySet="SANBAY">
+          <ScalarProperty Name="MASB" ColumnName="MASB" />
+          <ScalarProperty Name="TENSB" ColumnName="TENSB" />
+          <ScalarProperty Name="THANHPHO" ColumnName="THANHPHO" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="THONGKE_DOANHTHU">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.THONGKE_DOANHTHU">
+        <MappingFragment StoreEntitySet="THONGKE_DOANHTHU">
+          <ScalarProperty Name="MACB" ColumnName="MACB" />
+          <ScalarProperty Name="NGAY" ColumnName="NGAY" />
+          <ScalarProperty Name="TONGDOANHTHU" ColumnName="TONGDOANHTHU" />
+          <ScalarProperty Name="SOLUONGVE" ColumnName="SOLUONGVE" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="VEMAYBAYs">
+      <EntityTypeMapping TypeName="QUANLYMAYBAYModel.VEMAYBAY">
+        <MappingFragment StoreEntitySet="VEMAYBAY">
+          <ScalarProperty Name="MAVE" ColumnName="MAVE" />
+          <ScalarProperty Name="MAGHE" ColumnName="MAGHE" />
+          <ScalarProperty Name="MAHG" ColumnName="MAHG" />
+          <ScalarProperty Name="GIAVE" ColumnName="GIAVE" />
+          <ScalarProperty Name="MACB" ColumnName="MACB" />
+          <ScalarProperty Name="MANV" ColumnName="MANV" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <FunctionImportMapping FunctionImportName="sp_BackupDatabase" FunctionName="QUANLYMAYBAYModel.Store.sp_BackupDatabase" />
+    <FunctionImportMapping FunctionImportName="SP_ThanhToanGioHang" FunctionName="QUANLYMAYBAYModel.Store.SP_ThanhToanGioHang" />
+    <FunctionImportMapping FunctionImportName="sp_CursorTaoPhieuDatVe" FunctionName="QUANLYMAYBAYModel.Store.sp_CursorTaoPhieuDatVe" />
+    <FunctionImportMapping FunctionImportName="sp_DatVe" FunctionName="QUANLYMAYBAYModel.Store.sp_DatVe" />
+    <FunctionImportMapping FunctionImportName="sp_DeleteEmployee_SafeTransaction" FunctionName="QUANLYMAYBAYModel.Store.sp_DeleteEmployee_SafeTransaction" />
+    <FunctionImportMapping FunctionImportName="sp_DonVeHetHan" FunctionName="QUANLYMAYBAYModel.Store.sp_DonVeHetHan" />
+    <FunctionImportMapping FunctionImportName="sp_UpdateFlightStatus_Cursor" FunctionName="QUANLYMAYBAYModel.Store.sp_UpdateFlightStatus_Cursor" />
+  </EntityContainerMapping>
+</Mapping>

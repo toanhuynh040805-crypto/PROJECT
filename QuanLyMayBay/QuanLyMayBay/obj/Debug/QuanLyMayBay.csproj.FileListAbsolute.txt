@@ -1,0 +1,678 @@
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.dll.config
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.pdb
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.exe
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.exe.config
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.rsp
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.exe
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.exe.config
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.rsp
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Managed.Core.targets
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.AppContext.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Collections.Immutable.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Console.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Globalization.Calendars.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.Compression.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.FileSystem.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Net.Http.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Net.Sockets.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Reflection.Metadata.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.ValueTuple.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XmlDocument.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XPath.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.exe
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.exe.config
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.rsp
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\VBCSCompiler.exe
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\VBCSCompiler.exe.config
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Antlr3.Runtime.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.SqlServer.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Web.Infrastructure.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Newtonsoft.Json.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Helpers.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Mvc.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Optimization.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Razor.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Deployment.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Razor.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\WebGrease.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.SqlServer.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Helpers.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Mvc.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Optimization.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Razor.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Deployment.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Razor.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Newtonsoft.Json.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Antlr3.Runtime.pdb
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.csproj.AssemblyReference.cache
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.csproj.CoreCompileInputs.cache
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMa.EF8CF1C3.Up2Date
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.pdb
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.Parser.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.Framework.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ExcelNumberFormat.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Bcl.HashCode.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\RBush.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\SixLabors.Fonts.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Buffers.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Memory.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Numerics.Vectors.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.pdb
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.Parser.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.Framework.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ExcelNumberFormat.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Bcl.HashCode.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\RBush.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\SixLabors.Fonts.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Buffers.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Memory.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Numerics.Vectors.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\TKW\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Rotativa.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.dll.config
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.pdb
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.exe
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.exe.config
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.rsp
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.exe
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.exe.config
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.rsp
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.AppContext.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Collections.Immutable.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Console.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Globalization.Calendars.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.Compression.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.FileSystem.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Net.Http.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Net.Sockets.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Reflection.Metadata.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.ValueTuple.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XPath.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.exe
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.exe.config
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.rsp
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\VBCSCompiler.exe
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\VBCSCompiler.exe.config
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Antlr3.Runtime.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.Parser.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.Framework.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.SqlServer.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ExcelNumberFormat.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Bcl.HashCode.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Web.Infrastructure.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Newtonsoft.Json.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\RBush.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Rotativa.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\SixLabors.Fonts.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Buffers.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Memory.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Numerics.Vectors.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Helpers.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Mvc.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Optimization.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Razor.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Deployment.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Razor.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\WebGrease.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.pdb
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.Parser.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.Framework.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.SqlServer.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ExcelNumberFormat.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Bcl.HashCode.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\RBush.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\SixLabors.Fonts.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Buffers.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Memory.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Numerics.Vectors.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Helpers.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Mvc.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Optimization.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Razor.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Deployment.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Razor.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Newtonsoft.Json.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Antlr3.Runtime.pdb
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.csproj.AssemblyReference.cache
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.csproj.CoreCompileInputs.cache
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMa.EF8CF1C3.Up2Date
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.dll
+D:\Zalo Received Files\AircraftManagement-main\AircraftManagement-main\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.pdb
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.dll.config
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.pdb
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.exe
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.exe.config
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.rsp
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.exe
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.exe.config
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.rsp
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.AppContext.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Collections.Immutable.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Console.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Globalization.Calendars.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.Compression.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.FileSystem.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Net.Http.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Net.Sockets.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Reflection.Metadata.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.ValueTuple.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XPath.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.exe
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.exe.config
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.rsp
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\VBCSCompiler.exe
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\VBCSCompiler.exe.config
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Antlr3.Runtime.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.Parser.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.Framework.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.SqlServer.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ExcelNumberFormat.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Bcl.HashCode.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Web.Infrastructure.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Newtonsoft.Json.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\RBush.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Rotativa.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\SixLabors.Fonts.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Buffers.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Memory.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Numerics.Vectors.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Helpers.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Mvc.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Optimization.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Razor.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Deployment.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Razor.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\WebGrease.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.pdb
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.Parser.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.Framework.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.SqlServer.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ExcelNumberFormat.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Bcl.HashCode.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\RBush.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\SixLabors.Fonts.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Buffers.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Memory.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Numerics.Vectors.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Helpers.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Mvc.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Optimization.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Razor.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Deployment.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Razor.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Newtonsoft.Json.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Antlr3.Runtime.pdb
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.csproj.AssemblyReference.cache
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.csproj.CoreCompileInputs.cache
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMa.EF8CF1C3.Up2Date
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.pdb
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\BCrypt.Net-Next.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Otp.NET.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\BCrypt.Net-Next.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.dll.config
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.pdb
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.exe
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.exe.config
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.rsp
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.exe
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.exe.config
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.rsp
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Managed.Core.targets
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.AppContext.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Collections.Immutable.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Console.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Globalization.Calendars.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.Compression.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.FileSystem.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Net.Http.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Net.Sockets.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Reflection.Metadata.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.ValueTuple.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XmlDocument.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XPath.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.exe
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.exe.config
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.rsp
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\VBCSCompiler.exe
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\VBCSCompiler.exe.config
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Antlr3.Runtime.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\BCrypt.Net-Next.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.Parser.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.Framework.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.SqlServer.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ExcelNumberFormat.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Bcl.HashCode.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Web.Infrastructure.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Newtonsoft.Json.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Otp.NET.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\RBush.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Rotativa.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\SixLabors.Fonts.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Buffers.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Memory.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Numerics.Vectors.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Helpers.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Mvc.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Optimization.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Razor.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Deployment.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Razor.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\WebGrease.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\BCrypt.Net-Next.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.pdb
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.Parser.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.Framework.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.SqlServer.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ExcelNumberFormat.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Bcl.HashCode.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\RBush.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\SixLabors.Fonts.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Buffers.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Memory.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Numerics.Vectors.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Helpers.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Mvc.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Optimization.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Razor.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Deployment.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Razor.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Newtonsoft.Json.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Antlr3.Runtime.pdb
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.csproj.AssemblyReference.cache
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.csproj.CoreCompileInputs.cache
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMa.EF8CF1C3.Up2Date
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.dll
+D:\LTW-DoAn\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.pdb
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.dll.config
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.pdb
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.exe
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.exe.config
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.rsp
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.exe
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.exe.config
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.rsp
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.AppContext.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Collections.Immutable.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Console.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Globalization.Calendars.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.Compression.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.FileSystem.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Net.Http.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Net.Sockets.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Reflection.Metadata.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.ValueTuple.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XPath.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.exe
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.exe.config
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.rsp
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\VBCSCompiler.exe
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\roslyn\VBCSCompiler.exe.config
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Antlr3.Runtime.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\BCrypt.Net-Next.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.Parser.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.Framework.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.SqlServer.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ExcelNumberFormat.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Bcl.HashCode.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Web.Infrastructure.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Newtonsoft.Json.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Otp.NET.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\RBush.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Rotativa.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\SixLabors.Fonts.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Buffers.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Memory.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Numerics.Vectors.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Helpers.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Mvc.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Optimization.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Razor.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Deployment.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Razor.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\WebGrease.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\BCrypt.Net-Next.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.pdb
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.Parser.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.Framework.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.SqlServer.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\ExcelNumberFormat.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Bcl.HashCode.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\RBush.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\SixLabors.Fonts.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Buffers.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Memory.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Numerics.Vectors.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Helpers.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Mvc.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Optimization.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Razor.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Deployment.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Razor.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Newtonsoft.Json.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Antlr3.Runtime.pdb
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.csproj.AssemblyReference.cache
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.csproj.CoreCompileInputs.cache
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMa.EF8CF1C3.Up2Date
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.pdb
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Net.Http.Formatting.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Http.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Http.WebHost.dll
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Net.Http.Formatting.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Http.xml
+D:\Zalo Received Files\QL_MayBay\QL_MayBay\QL_MayBay\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Http.WebHost.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.csproj.AssemblyReference.cache
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.csproj.CoreCompileInputs.cache
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMayBay.pdb
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.dll.config
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\QuanLyMayBay.pdb
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.exe
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.exe.config
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csc.rsp
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.exe
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.exe.config
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\csi.rsp
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Managed.Core.targets
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.AppContext.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Collections.Immutable.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Console.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Globalization.Calendars.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.Compression.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.FileSystem.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Net.Http.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Net.Sockets.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Reflection.Metadata.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.ValueTuple.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XmlDocument.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XPath.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.exe
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.exe.config
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\vbc.rsp
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\VBCSCompiler.exe
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\roslyn\VBCSCompiler.exe.config
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Antlr3.Runtime.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\BCrypt.Net-Next.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.Parser.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.Framework.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.SqlServer.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ExcelNumberFormat.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Bcl.HashCode.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Web.Infrastructure.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Newtonsoft.Json.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Otp.NET.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\RBush.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Rotativa.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\SixLabors.Fonts.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Buffers.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Memory.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Net.Http.Formatting.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Numerics.Vectors.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Runtime.CompilerServices.Unsafe.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Helpers.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Http.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Http.WebHost.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Mvc.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Optimization.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Razor.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Deployment.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Razor.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\WebGrease.dll
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\BCrypt.Net-Next.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.pdb
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ClosedXML.Parser.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\DocumentFormat.OpenXml.Framework.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\EntityFramework.SqlServer.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\ExcelNumberFormat.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.Bcl.HashCode.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\RBush.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\SixLabors.Fonts.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Buffers.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Memory.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Net.Http.Formatting.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Numerics.Vectors.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Runtime.CompilerServices.Unsafe.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Http.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Http.WebHost.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Helpers.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Mvc.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Optimization.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.Razor.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Deployment.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\System.Web.WebPages.Razor.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Newtonsoft.Json.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Antlr3.Runtime.pdb
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\Cac_Mon_Hoc\300_bai_code_thieu_nhi\Do_An_Tren_Lop\HQTCSDL\AircraftManagement-main\QuanLyMayBay\QuanLyMayBay\obj\Debug\QuanLyMa.EF8CF1C3.Up2Date
